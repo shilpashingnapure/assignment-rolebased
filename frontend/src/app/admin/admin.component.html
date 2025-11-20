@@ -1,0 +1,27 @@
+<div class="admin-container">
+  <div class="left">
+    <h2>Admin</h2>
+    <ul>
+      <li (click)="currentView = 'faculty'">Faculty</li>
+      <li (click)="currentView = 'students'">Students</li>
+    </ul>
+  </div>
+
+  <div class="right">
+    <!-- Faculty View -->
+    <div *ngIf="currentView === 'faculty'">
+      <div>
+        <h3>Faculty List</h3>
+        <button>Add Faculty</button>
+      </div>
+    </div>
+
+    <!-- Student View -->
+    <div *ngIf="currentView === 'students'">
+        <div>
+        <h3>Student List</h3>
+        <button>Add Student</button>
+      </div>
+    </div>
+  </div>
+</div>
